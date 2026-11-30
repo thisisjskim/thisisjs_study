@@ -1,12 +1,12 @@
 ---
-title: "논문 인박스 — 2026-11-23"
-updated: 2026-11-23
+title: "논문 인박스 — 2026-11-30"
+updated: 2026-11-30
 kind: papers
 ---
 
-# 📬 논문 인박스 — 2026-11-23
+# 📬 논문 인박스 — 2026-11-30
 
-> 새 논문 **19편** — 🆕 신간(최근 14일, 최신순) + ✅ 검증(최근 2년, 인용순). 🚧 = 내 막힌 길목과 닿는 논문.
+> 새 논문 **17편** — 🆕 신간(최근 14일, 최신순) + ✅ 검증(최근 2년, 인용순). 🚧 = 내 막힌 길목과 닿는 논문.
 > 세션에서 *"이번 주 새 논문 같이 보자"* 라고 하면 러너가 여기서 골라 준다.
 > 다 읽을 필요 없다 — **제목과 초록만 훑고 1편만 골라** 깊게 보는 편이 낫다.
 
@@ -16,107 +16,97 @@ kind: papers
 
 ## Yoo, Hoi-Jun
 
-### 🆕 [Hardware Acceleration of Vision-Language-Action Models with Weight Precision Rising over the Flow Steps](https://doi.org/10.48550/arxiv.2611.24234)
-<sub>2026-11-18 · Robin Geens, Simon Haepers, Jonas Crols 외 · arXiv (Cornell University)</sub>
+### ✅ [ELMoE-3D: Leveraging Intrinsic Elasticity of MoE for Hybrid-Bonding-Enabled Self-Speculative Decoding in On-Premises Serving](https://doi.org/10.48550/arxiv.2604.14626)
+<sub>2026-04-16 · Yuseon Choi, Jingu Lee, Jungjun Oh 외 · arXiv</sub>
 
-> Vision-language-action (VLA) models such as GR00T control robots through an action head: a diffusion transformer that turns noise into a chunk of actions in a few flow-matching steps. Every step re-reads all of the head's weights from DRAM but applies each weight to only about fifty tokens. Inference is therefore memory-bound, and its latency and energy are largely determined by the total number o
+> Mixture-of-Experts (MoE) models have become the dominant architecture for large-scale language models, yet on-premises serving remains fundamentally memory-bound as batching turns sparse per-token compute into dense memory activation. Memory-centric architectures (PIM, NMP) improve bandwidth but leave compute underutilized under MoE's low arithmetic intensity on high batch sizes. Speculative decod
 
-### 🆕 [Mutable Inference: Architecting LLM Accelerators for Inference-Time Learning](https://doi.org/10.48550/arxiv.2611.18523)
-<sub>2026-11-13 · Yimin Gao, Liangtao Dai, Melika Morsali 외 · arXiv (Cornell University)</sub>
+### ✅ [Hardwired-Neuron Language Processing Units as General-Purpose Cognitive Substrates](https://doi.org/10.1145/3779212.3790169)
+<sub>2026-03-22 · Yang Liu, Yi Chen, Yongwei Zhao 외 · International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)</sub>
 
-> Long-context LLMs must retain growing histories, but full attention makes each new token increasingly expensive. Inference-time learning (ITL) offers another approach. The model keeps training on the context during inference, retaining what it learns in its weights. Recent work shows that ITL can match full-context attention quality while attending only to a recent fixed-size window. This bounds a
-
-### ✅ [Perceptual-Centric Image Super-Resolution using Heterogeneous Processors on Mobile Devices](https://doi.org/10.1145/3636534.3690698)
-<sub>2024-12-04 · Kai Huang, Xiangyu Yin, Tao Gu 외 · ACM Annual International Conference on Mobile Computing and Networking (MobiCom)</sub>
-
-> Image super-resolution (SR) is widely used on mobile devices to enhance user experience. However, neural networks used for SR are computationally expensive, posing challenges for mobile devices with limited computing power. A viable solution is to use heterogeneous processors on mobile devices, especially the specialized hardware AI accelerators, for SR computations, but the reduced arithmetic pre
-
-### ✅ [DSTAR: Accelerating Diffusion Transformers via Spatial and Temporal Redundancy Reduction](https://doi.org/10.48550/arxiv.2607.15846)
-<sub>2026-07-17 · Chi Zhang, Jieru Zhao, Yu Feng 외 · arXiv (Cornell University)</sub>
-
-> Diffusion Transformers (DiTs) have been widely used in many tasks, including image synthesis, video generation, and content editing. However, their multi-iteration inference process leads to performance inefficiency and high energy consumption. Existing acceleration methods primarily focus on reducing temporal redundancy between adjacent timesteps, but often overlook the specific features of DiTs.
+> The rapid advancement of Large Language Models (LLMs) has established language as a core general-purpose cognitive substrate, driving the demand for specialized Language Processing Units (LPUs) tailored for LLM inference. To overcome the growing energy consumption of LLM inference systems, this paper proposes a Hardwired-Neurons Language Processing Unit (HNLPU), which physically hardwires LLM weig
 
 
 ## On-device AI accelerator
 
-### 🆕 [One-Year Prediction of Vision-Threatening Diabetic Retinopathy Complications Using Multimodal Artificial Intelligence: A Multicenter Real-World Study](https://doi.org/10.21203/rs.3.rs-11433556/v1)
-<sub>2026-11-18 · Mostafa EL HABIB DAHO, Philippe Zhang, Alireza Rezaei 외 · Research Square · 🚧 Virtual Short · Short</sub>
+### 🆕 [BioTrap OpenVision: An Open-Source Edge AI System for Non-Invasive Insect Biodiversity Monitoring](https://doi.org/10.3390/environments13120647)
+<sub>2026-11-25 · Paolo Piccolo, Annamaria Gentile, Maria D’Elia 외 · Environments · 🚧 Open Circuit Voltage · Open Circuit</sub>
 
-> Current diabetic retinopathy management relies primarily on contemporaneous severity grading and does not directly quantify the short-term risk of vision-threatening complications. We developed and internally evaluated image-based artificial intelligence models for one-year prediction of diabetic retinopathy severity, proliferative diabetic retinopathy (PDR) and center-involved diabetic macular ed
+> Urban environments face increasing biodiversity loss, highlighting the need for accessible and scalable tools to monitor insect communities. This study presents a low-cost, do-it-yourself (DIY), AI-assisted camera system designed to automate insect observations and explore the feasibility of estimating morphospecies-based biodiversity indices in urban environments. The system integrates a camera, 
 
-### 🆕 [SMBQ : An Efficient Stealing Multi‐Bucket Queue Scheduling Framework for Multicore Systems](https://doi.org/10.1002/cpe.71021)
-<sub>2026-11-18 · Zhenhua Zhang, Wenwu Yu, Haofei Meng 외 · Concurrency and Computation Practice and Experience · 🚧 Independent source 제거 · Dependent source</sub>
+### 🆕 [THE GENERATIVE ARTIFICIAL INTELLIGENCE IN ADHD PATIENT SUPPORT: THE SAFETY OF DIGITAL RECOMMENDATIONS AND DEVELOPER LIABILITY](https://doi.org/10.18623/rvd.v23.19.092)
+<sub>2026-11-26 · Andrey Romanenko, Dmitry M. Mikhaylov, Виктор Иванович Абрамов 외 · Veredas do Direito Direito Ambiental e Desenvolvimento Sustentável · 🚧 Virtual Short · Short</sub>
 
-> Ensuring rapid responses to high‐priority tasks, balancing workloads across threads, and efficiently utilizing computing resources are essential to improving the performance of resource‐constrained multicore platforms. However, existing priority scheduling methods face two major challenges. (1) Global ordering strategies can reduce redundant computation, but frequent cross‐thread synchronization c
+> Attention-Deficit/Hyperactivity Disorder (ADHD) affects 5% to 7% of school-aged children globally, with annual losses in the hundreds of billions of dollars. Shortages of mental health specialists and multi-year diagnostic delays drive patients and caregivers towards digital conversational tools, particularly large language models (LLMs). While diagnostic AI achieves 97.29% classification accuracy
 
-### 🆕 [EdgeAgent: Orchestrating On-Device LLM inference for End-User Multi-Agent Systems on CPU-GPU Unified Memory Architectures](https://doi.org/10.1145/3845814.3850072)
-<sub>2027-04-10 · Yuhai Long, Yuanxin Wei, Kai Wu 외 · International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS) · 🚧 Short Circuit Current · Rth 계산</sub>
+### 🆕 [AI Safety and Compute Efficiency for Hybrid AI: Stop Paying Twice for the Same AI Inference Across Phone, Edge and Cloud (Apple Siri and Private Cloud Compute, Qualcomm, Nokia AI-RAN, Huawei Ascend)](https://doi.org/10.5281/zenodo.24625635)
+<sub>2026-11-28 · Sangam Das · Zenodo (CERN European Organization for Nuclear Research) · 🚧 Node Analysis · node voltage</sub>
 
-> Emerging multi-agent LLMs demand privacy-preserving edge deployment, yet current inference systems struggle with these collaborative workflows. Specifically, the memory-bound decode phase causes severe bus contention on unified memory architectures (UMA), paralyzing naive CPU-GPU co-execution. Furthermore, speculative decoding in multi-agent workloads faces extreme variance in drafting difficulty,
+> Description Patent filed: Indian Patent Application 202631141999, filed 27 November 2026 (patent-pending concept, India). Public disclosure: 28 November 2026 (this record and the IETF Internet-Draft below). AI assistants and agents now run across several places. A request may start on a phone, continue on an edge node or private cloud, and finish in a data-centre model. At each hop, the next tier 
 
-### ✅ [Toward Edge General Intelligence With Agentic AI and Agentification: Concepts, Technologies, and Future Directions](https://doi.org/10.1109/comst.2026.3651702)
-<sub>2026-01-01 · Ruichen Zhang, Guangyuan Liu, Yinqiu Liu 외 · IEEE Communications Surveys & Tutorials · 🚧 Independent source 제거 · Dependent source</sub>
+### ✅ [The Impact of Artificial Intelligence on Healthcare: A Comprehensive Review of Advancements in Diagnostics, Treatment, and Operational Efficiency](https://doi.org/10.1002/hsr2.70312)
+<sub>2025-01-01 · Md. Faiyazuddin, Syed Jalal Q. Rahman, Gaurav Anand 외 · Health Science Reports · 🚧 Operational Amplifier · Open-loop Operational Amplifier</sub>
 
-> The rapid expansion of sixth-generation (6G) wireless networks and the Internet of Things (IoT) has catalyzed the evolution from centralized cloud intelligence towards decentralized edge general intelligence. However, traditional edge intelligence methods, characterized by static models and limited cognitive autonomy, fail to address the dynamic, heterogeneous, and resource-constrained scenarios i
+> Background and Aims: Artificial Intelligence (AI) beginning to integrate in healthcare, is ushering in a transformative era, impacting diagnostics, altering personalized treatment, and significantly improving operational efficiency. The study aims to describe AI in healthcare, including important technologies like robotics, machine learning (ML), deep learning (DL), and natural language processing
 
-### ✅ [Artificial intelligence in nursing: an integrative review of clinical and operational impacts](https://doi.org/10.3389/fdgth.2025.1552372)
-<sub>2025-03-07 · Salwa Eweis Hassanein, Rabie Adel El Arab, Amany Ahmed Abdrbo 외 · Frontiers in Digital Health · 🚧 Operational Amplifier · Open-loop Operational Amplifier</sub>
+### ✅ [Shaping the Future of Healthcare: Ethical Clinical Challenges and Pathways to Trustworthy AI](https://doi.org/10.3390/jcm14051605)
+<sub>2025-02-27 · Polat Göktaş, Andrzej E. Grzybowski · Journal of Clinical Medicine · 🚧 Rth 계산</sub>
 
-> Background: Advances in digital technologies and artificial intelligence (AI) are reshaping healthcare delivery, with AI increasingly integrated into nursing practice. These innovations promise enhanced diagnostic precision, improved operational workflows, and more personalized patient care. However, the direct impact of AI on clinical outcomes, workflow efficiency, and nursing staff well-being re
+> Background/Objectives: Artificial intelligence (AI) is transforming healthcare, enabling advances in diagnostics, treatment optimization, and patient care. Yet, its integration raises ethical, regulatory, and societal challenges. Key concerns include data privacy risks, algorithmic bias, and regulatory gaps that struggle to keep pace with AI advancements. This study aims to synthesize a multidisci
 
 
 ## Neural rendering and NeRF accelerator
 
-### 🆕 [Grounding Gaussian Splatting Geometry with Stochastic Solids](https://doi.org/10.1145/3829340.3842166)
-<sub>2026-11-30 · Baowen Zhang, Chenxing Jiang, Heng Li 외 · SIGGRAPH Asia Conference Papers · 🚧 Open Circuit Voltage · Open Circuit</sub>
+### 🆕 [A Survey of Generative Categories and Techniques in Multimodal Generative Models](https://doi.org/10.32604/cmc.2026.091637)
+<sub>2027-01-01 · Longzhen Han, Awes Mubarak, Almas Baimagambetov 외 · Computers, materials & continua/Computers, materials & continua (Print) · 🚧 Negative Feedback</sub>
 
-> Gaussian Splatting (GS) has demonstrated impressive quality and efficiency in novel view synthesis. However, shape extraction from Gaussian primitives remains an open problem. Due to inadequate geometry parameterization and approximation, existing shape reconstruction methods suffer from poor multi-view consistency and are sensitive to floaters. In this paper, we present a rigorous theoretical der
+> Multimodal generative models (MGMs) have rapidly expanded beyond text generation to encompass images, music, video, human motion, and 3D objects. This survey categorises six primary text-conditioned generative modalities and examines how four techniques, namely self-supervised learning, mixture of experts, reinforcement learning from human feedback, and chain-of-thought prompting, are adapted acro
 
-### 🆕 [A lightweight Gaussian-based framework for real-time facial expression enhancement in 3D avatar systems](https://doi.org/10.64820/aepjrr.32.1.7.122026)
-<sub>2026-12-31 · Muhammad Shaheer, Safyan Jameel, Syed Farhad Shah Bukhari 외 · Journal of Robotics Research · 🚧 Virtual Short</sub>
+### 🆕 [Analysing Mitochondrial Morphology in Fluorescence Microscopy Images using Simulation-Supervised Learning, Electron Microscopy Data, and Learned Shape Priors](https://hdl.handle.net/11250/5599461)
+<sub>2026-12-02 · Abhinanda Ranjit Punnakkal · NVA (Nasjonalt vitenarkiv) · 🚧 Node Analysis</sub>
 
-> Facial expression modeling is a basic part of the contemporary 3D avatar systems as it plays an important role in emotional communication and engagement with the user and realism in the virtual environment. While there have been remarkable progress in neural rendering, Neural Radiance Field (NeRF) and Gaussian-based avatar representations have brought up impressive visual fidelity, the majority of
+> Quantitative analysis of mitochondrial morphology offers valuable insights into cellular state, yet it remains technically challenging due to the small size, structural diversity, and dense packing of mitochondria. Although fluorescence microscopy enables selective and relatively accessible visualisation of mitochondria, its finite spatial resolution and incomplete axial information complicate rel
 
-### 🆕 [OMEGA-Avatar: One-shot Modeling of 360° Gaussian Avatars](https://doi.org/10.1145/3829340.3842298)
-<sub>2026-11-30 · 夏泽昊 Xia Zehao, Yiqun Wang, Zhengda Lu 외 · SIGGRAPH Asia Conference Papers · 🚧 Short Circuit Current</sub>
+### 🆕 [Spatial-Temporal State Propagation Autoregressive Model for 4D Object Generation](https://doi.org/10.1145/3829340.3842185)
+<sub>2026-11-30 · Liying Yang, Jialun Liu, JiaKui Hu 외 · SIGGRAPH Asia Conference Papers · 🚧 Short Circuit Current</sub>
 
-> Creating high-fidelity, animatable 3D avatars from a single image remains a formidable challenge. We identified three desirable attributes of avatar generation: 1) the method should create avatars from a single image in a one-shot setting without per-identity network optimization, 2) model a 360° full-head, and 3) produce animation-ready results. However, current works address only two of the thre
+> Generating high-quality 4D objects with spatial-temporal consistency is still formidable. Existing diffusion-based methods often struggle with spatial-temporal inconsistency, as they fail to leverage outputs from all previous timesteps to guide the generation at the current timestep. Therefore, we propose a Spatial-Temporal State Propagation AutoRegressive Model (4DSTAR), which generates 4D object
 
-### ✅ [MoGe: Unlocking Accurate Monocular Geometry Estimation for Open-Domain Images with Optimal Training Supervision](https://doi.org/10.1109/cvpr52734.2025.00496)
-<sub>2025-06-10 · Ruicheng Wang, Sicheng Xu, Cassie Dai 외 · IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings · 🚧 Open Circuit Voltage · Open Circuit</sub>
+### ✅ [Structured 3D Latents for Scalable and Versatile 3D Generation](https://doi.org/10.1109/cvpr52734.2025.02000)
+<sub>2025-06-10 · Jianfeng Xiang, Zelong Lv, Sicheng Xu 외 · IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings</sub>
 
-> We present MoGe, a powerful model for recovering 3D geometry from monocular open-domain images. Given a single image, our model directly predicts a 3D point map of the captured scene with an affine-invariant representation, which is agnostic to true global scale and shift. This new representation precludes ambiguous supervision in training and facilitates effective geometry learning. Furthermore, 
+> We introduce a novel 3D generation method for versatile and high-quality 3D asset creation. The cornerstone is a unified Structured LATent (SLat) representation which allows decoding to different output formats, such as Radiance Fields, 3D Gaussians, and meshes. This is achieved by integrating a sparsely-populated 3D grid with dense multiview visual features extracted from a powerful vision founda
 
-### ✅ [Gen3C: 3D-Informed World-Consistent Video Generation with Precise Camera Control](https://doi.org/10.1109/cvpr52734.2025.00574)
-<sub>2025-06-10 · Xuanchi Ren, Tianchang Shen, Jiahui Huang 외 · IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings · 🚧 Infinite Input Resistance</sub>
+### ✅ [Cosmos World Foundation Model Platform for Physical AI](https://doi.org/10.48550/arxiv.2501.03575)
+<sub>2025-01-07 · NVIDIA, :, Niket Agarwal 외 · arXiv</sub>
 
-> We present Gen3C, a generative video model with precise Camera Control and temporal 3D Consistency. Prior video models already generate realistic videos, but they tend to leverage little 3D information, leading to inconsistencies, such as objects popping in and out of existence. Camera control, if implemented at all, is imprecise, because camera parameters are mere inputs to the neural network whi
+> Physical AI needs to be trained digitally first. It needs a digital twin of itself, the policy model, and a digital twin of the world, the world model. In this paper, we present the Cosmos World Foundation Model Platform to help developers build customized world models for their Physical AI setups. We position a world foundation model as a general-purpose world model that can be fine-tuned into cu
 
 
 ## Computing-in-memory and processing-in-memory
 
-### 🆕 [BEHAVIORAL AND TEMPORAL FACTORS IN MALICIOUS-NODE DETECTION FOR RPL-BASED 6LoWPAN NETWORKS: A CONTROLLED SYNTHETIC STUDY](https://doi.org/10.17654/74101125)
-<sub>2027-01-01 · KONE Kigninman Désiré, LOUKOU Kouadio Denis, Dozohoua Silue 외 · Far East Journal of Electronics and Communications · 🚧 Node Analysis · node voltage</sub>
+### 🆕 [Voltage forecasting in IoT systems: classical and AI models](https://doi.org/10.11591/ijpeds.v17.i4.pp3075-3090)
+<sub>2026-12-01 · Sandro Carneiro Ribeiro, Leonardo de Carvalho Vidal · International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering · 🚧 Virtual Short · Node Analysis</sub>
 
-> This controlled synthetic study examines how forwarding evidence, topology-oriented evidence, temporal context, and classifier choice influence malicious-node identification in RPL-oriented 6LoWPAN settings. Node behavior is characterized using inter-arrival time, packet forwarding ratio, rank inconsistency, and parent change rate. Thirty paired runs are conducted with 600 independent node profile
+> This paper presents a low-cost internet of things (IoT)-based electrical monitoring system with short-term voltage forecasting using an ESP32 microcontroller. The proposed system integrates electrical measurement, wireless communication, cloud storage, statistical analysis, and forecasting in a real residential installation. Voltage, current, active power, frequency, and power factor were continuo
 
-### 🆕 [Direct-Access-Enabled GPU Memory Offloading with Optimal Efficiency for LLM Inference](https://doi.org/10.1145/3845814.3850046)
-<sub>2027-04-10 · Shouxu Lin, Zhiyuan Guo, Jiaxin Lin 외 · International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS) · 🚧 Independent source 제거 · Dependent source</sub>
+### 🆕 [ComPIM: A Processing-in-Memory Accelerator for Compressed DNNs without Decompression](https://doi.org/10.32604/cmc.2026.088638)
+<sub>2027-01-01 · Young Seo Lee · Computers, materials & continua/Computers, materials & continua (Print) · 🚧 Independent source 제거 · Dependent source</sub>
 
-> LLM inference is constrained by GPU memory capacity and bandwidth. Tiered memory architectures mitigate this by allowing the GPU to offload memory to the remote tier. However, existing memory offloading frameworks rely on prefetching data into local GPU HBM. This approach underutilizes system resources by introducing HBM contention, squandering memory capacity, and creating pipeline bubbles. We sh
+> The increasing size and complexity of modern deep neural networks (DNNs) introduce significant challenges for deployment on resource-constrained embedded systems. Though the quantization techniques reduce memory usage and computational complexity by replacing high-precision parameters with low-precision counterparts, they are not sufficient for meeting the strict resource constraints in edge envir
 
-### 🆕 [Evaluating Continual Learning Techniques in Edge AI for Real-Time Applications](https://doi.org/10.33425/3066-1226.1184)
-<sub>2026-12-30 · Farheen Sultana, Mohd Zabih, Janardhan Golla 외 · Global Journal of Engineering Innovations and Interdisciplinary Research · 🚧 Independent source 제거 · Dependent source</sub>
+### 🆕 [SHAP-based Feature Stability Analysis for High-dimensional IoT Intrusion Detection Using Deep Neural Network](https://doi.org/10.22266/ijies2026.1231.04)
+<sub>2026-12-31 · Praveen Shivanna, Priti Mishra · International journal of intelligent engineering and systems · 🚧 Node Analysis · Rth 계산</sub>
 
-> This research investigates the efficacy of various continual learning techniques—Elastic WeightConsolidation (EWC), Experience Replay, and Knowledge Distillation—within the framework of EdgeAI for real-time applications. Continual learning, crucial for adapting AI models to new data whilepreserving previously acquired knowledge, presents unique challenges when deployed on resource-constrained edge
+> In today's world, the Internet of Things (IoT) has emerged as a vital network infrastructure in the process of digitalization. However, existing works struggle with high-dimensional and redundant features that increase computation and reduce efficiency. Furthermore, they fail to distinguish critical features for specific attack types, making their security decisions difficult to interpret. This ma
 
-### ✅ [NVILA: Efficient Frontier Visual Language Models](https://doi.org/10.1109/cvpr52734.2025.00390)
-<sub>2025-06-10 · Zhijian Liu, Ligeng Zhu, Baifeng Shi 외 · IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings · 🚧 Open Circuit Voltage · Open Circuit</sub>
+### ✅ [A-Mem: Agentic Memory for LLM Agents](https://doi.org/10.52202/085713-0593)
+<sub>2025-01-01 · Wujiang Xu, Zujie Liang, Kai Mei 외 · neural information processing systems · 🚧 Short Circuit Current</sub>
 
-> Visual language models (VLMs) have made significant advances in accuracy in recent years. However, their efficiency has received much less attention. This paper introduces NVILA, a family of open VLMs designed to optimize both efficiency and accuracy. Building on top of VILA, we improve its model architecture by first scaling up the spatial and temporal resolutions, and then compressing visual tok
+> While large language model (LLM) agents can effectively use external tools for complex real-world tasks, they require memory systems to leverage historical experiences. Current memory systems enable basic storage and retrieval but lack sophisticated memory organization, despite recent attempts to incorporate graph databases. Moreover, these systems' fixed operations and structures limit their adap
 
-### ✅ [Reinforcement Learning via Self-Distillation](https://doi.org/10.48550/arxiv.2601.20802)
-<sub>2026-01-28 · Jonas Hübotter, Frederike Lübeck, Lejs Behric 외 · arXiv (Cornell University) · 🚧 Short Circuit Current · Negative Feedback</sub>
+### ✅ [From Slow Bidirectional to Fast Autoregressive Video Diffusion Models](https://doi.org/10.1109/cvpr52734.2025.02138)
+<sub>2025-06-10 · Tianwei Yin, Qiang Zhang, Richard Zhang 외 · IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings · 🚧 Short Circuit Current</sub>
 
-> Large language models are increasingly post-trained with reinforcement learning in verifiable domains such as code and math. Yet, current methods for reinforcement learning with verifiable rewards (RLVR) learn only from a scalar outcome reward per attempt, creating a severe credit-assignment bottleneck. Many verifiable environments actually provide rich textual feedback, such as runtime errors or 
+> Current video diffusion models achieve impressive generation quality but struggle in interactive applications due to bidirectional attention dependencies. The generation of a single frame requires the model to process the entire sequence, including the future. We address this limitation by adapting a pretrained bidirectional diffusion transformer to an autoregressive transformer that generates fra
 
